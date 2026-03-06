@@ -1,7 +1,7 @@
 {
 	"version": 1,
 	"license": "CC-BY-SA-3.0",
-    "copyright": "Created by СyberBoich (Discord) for SS14 server Мёртвый Космос 14, resprite by sastr. (discord) for Space Station 14 server Мёртвый Космос",
+    "copyright": "Original taken from https://github.com/tgstation/tgstation at commit e3933ba938a75942766033558c1df261d33c3377, resprite by yri_nouri (Discord) & aiodse_ (Discord). Inhands by CyberBoich (Discord), resprite by aiodse_",
 	"size": {
 		"x": 32,
 		"y": 32
